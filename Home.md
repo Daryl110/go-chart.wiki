@@ -8,3 +8,15 @@ Within the javascript libraries implemented in the **go-chart** project are:
 
 * [D3.js](https://d3js.org/)
 * [Chartjs](https://www.chartjs.org/)
+
+# Charts
+
+## [Chartjs](https://www.chartjs.org/)
+
+* Bar chart
+
+![](https://i.imgur.com/oDpBanV.jpg)
+
+* Pie chart
+
+![](https://i.imgur.com/2DiFYJ8.jpg)
