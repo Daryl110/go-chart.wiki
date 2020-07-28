@@ -21,7 +21,7 @@ Within the javascript libraries implemented in the **go-chart** project are:
 
 ![](https://i.imgur.com/2DiFYJ8.jpg)
 
-## [Chartjs](https://www.chartjs.org/)
+## [D3.js](https://d3js.org/)
 
 * Collapsible Tree Chart
 
