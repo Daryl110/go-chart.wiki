@@ -13,10 +13,20 @@ Within the javascript libraries implemented in the **go-chart** project are:
 
 ## [Chartjs](https://www.chartjs.org/)
 
-* Bar chart
+* Bar Chart
 
 ![](https://i.imgur.com/oDpBanV.jpg)
 
-* Pie chart
+* Pie Chart
 
 ![](https://i.imgur.com/2DiFYJ8.jpg)
+
+## [Chartjs](https://www.chartjs.org/)
+
+* Collapsible Tree Chart
+
+![](https://i.imgur.com/cOzfwr9.jpg)
+
+* Graph Chart
+
+![](https://i.imgur.com/byHuczW.jpg)
