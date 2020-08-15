@@ -1,4 +1,4 @@
-# Go-chart
+# **Go-chart**
 
 Welcome to the **go-chart** wiki!
 
@@ -9,24 +9,44 @@ Within the javascript libraries implemented in the **go-chart** project are:
 * [D3.js](https://d3js.org/)
 * [Chartjs](https://www.chartjs.org/)
 
-# Charts
+# **Charts**
 
 ## [Chartjs](https://www.chartjs.org/)
 
-* Bar Chart
+* **Bar Chart**
 
 ![](https://i.imgur.com/oDpBanV.jpg)
 
-* Pie Chart
+* **Pie Chart**
 
 ![](https://i.imgur.com/2DiFYJ8.jpg)
 
+* **Line chart**
+
+![](https://i.imgur.com/UzAlHwi.jpg)
+
+* **Scatter chart**
+
+![](https://i.imgur.com/gKpaGAK.jpg)
+
+* **Doughnut chart**
+
+![](https://i.imgur.com/qFr0bXO.jpg)
+
+* **Polar area chart**
+
+![](https://i.imgur.com/ef89LUB.jpg)
+
+* **Radar chart**
+
+![](https://i.imgur.com/WLP3hJl.jpg)
+
 ## [D3.js](https://d3js.org/)
 
-* Collapsible Tree Chart
+* **Collapsible Tree Chart**
 
 ![](https://i.imgur.com/cOzfwr9.jpg)
 
-* Graph Chart
+* **Graph Chart**
 
 ![](https://i.imgur.com/byHuczW.jpg)
