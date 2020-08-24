@@ -50,3 +50,7 @@ Within the javascript libraries implemented in the **go-chart** project are:
 #### **Graph Chart**
 
 ![](https://i.imgur.com/byHuczW.jpg)
+
+#### **Directional Graph Chart**
+
+![](https://i.imgur.com/spBSV6D.jpg)
