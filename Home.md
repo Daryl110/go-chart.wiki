@@ -13,44 +13,44 @@ Within the javascript libraries implemented in the **go-chart** project are:
 
 ## [Chartjs](https://www.chartjs.org/)
 
-#### **Bar Chart**
+#### [**Bar Chart**](https://daryl110.github.io/go-chart-doc/ChartJSModule.html#.barChart)
 
 ![](https://i.imgur.com/oDpBanV.jpg)
 
-#### **Pie Chart**
+#### [**Pie Chart**](https://daryl110.github.io/go-chart-doc/ChartJSModule.html#.pieChart)
 
 ![](https://i.imgur.com/2DiFYJ8.jpg)
 
-#### **Line chart**
+#### [**Line chart**](https://daryl110.github.io/go-chart-doc/ChartJSModule.html#.lineChart)
 
 ![](https://i.imgur.com/UzAlHwi.jpg)
 
-#### **Scatter chart**
+#### [**Scatter chart**](https://daryl110.github.io/go-chart-doc/ChartJSModule.html#.scatterChart)
 
 ![](https://i.imgur.com/gKpaGAK.jpg)
 
-#### **Doughnut chart**
+#### [**Doughnut chart**](https://daryl110.github.io/go-chart-doc/ChartJSModule.html#.doughnutChart)
 
 ![](https://i.imgur.com/qFr0bXO.jpg)
 
-#### **Polar area chart**
+#### [**Polar area chart**](https://daryl110.github.io/go-chart-doc/ChartJSModule.html#.polarAreaChart)
 
 ![](https://i.imgur.com/ef89LUB.jpg)
 
-#### **Radar chart**
+#### [**Radar chart**](https://daryl110.github.io/go-chart-doc/ChartJSModule.html#.radarChart)
 
 ![](https://i.imgur.com/WLP3hJl.jpg)
 
 ## [D3.js](https://d3js.org/)
 
-#### **Collapsible Tree Chart**
+#### [**Collapsible Tree Chart**](https://daryl110.github.io/go-chart-doc/D3Module.html#.collapsableTreeChart)
 
 ![](https://i.imgur.com/cOzfwr9.jpg)
 
-#### **Graph Chart**
+#### [**Graph Chart**](https://daryl110.github.io/go-chart-doc/D3Module.html#.graphChart)
 
 ![](https://i.imgur.com/byHuczW.jpg)
 
-#### **Directional Graph Chart**
+#### [**Directional Graph Chart**](https://daryl110.github.io/go-chart-doc/D3Module.html#.directionalGraphChart)
 
 ![](https://i.imgur.com/hZxqGSc.jpg)
