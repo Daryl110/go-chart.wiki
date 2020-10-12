@@ -54,3 +54,7 @@ Within the javascript libraries implemented in the **go-chart** project are:
 #### [**Directional Graph Chart**](https://daryl110.github.io/go-chart-doc/D3Module.html#.directionalGraphChart)
 
 ![](https://i.imgur.com/hZxqGSc.jpg)
+
+#### [**Bubble Drag Chart**](https://daryl110.github.io/go-chart-doc/D3Module.html#.bubbleDragChart)
+
+![](https://i.imgur.com/BMPwD9E.png)
